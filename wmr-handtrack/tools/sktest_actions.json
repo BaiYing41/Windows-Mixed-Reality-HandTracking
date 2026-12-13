@@ -1,0 +1,33 @@
+{
+  "action_manifest_version": 0,
+  "alias_info": {},
+  "app_key": "sktest",
+  "bindings": {},
+  "controller_type": "generic",
+  "interaction_profiles": [],
+  "localization": {},
+  "actions": [
+    {
+      "name": "/actions/sktest/in/skeleton_left",
+      "type": "skeleton",
+      "skeleton": "/skeleton/hand/left"
+    },
+    {
+      "name": "/actions/sktest/in/skeleton_right",
+      "type": "skeleton",
+      "skeleton": "/skeleton/hand/right"
+    }
+  ],
+  "action_sets": [
+    {
+      "name": "/actions/sktest",
+      "usage": "single"
+    }
+  ],
+  "default_bindings": [
+    {
+      "controller_type": "holographic_controller",
+      "binding_url": "sktest_bindings.json"
+    }
+  ]
+}

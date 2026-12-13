@@ -1,0 +1,71 @@
+{
+  "jsonid": "input_profile",
+  "controller_type": "knuckles",
+  "should_show_binding_errors": false,
+  "input_bindingui_mode": "controller_handed",
+  "input_bindingui_left": {
+    "image": "{wmr_headtrackers}/icons/sample_controller.svg"
+  },
+  "input_bindingui_right": {
+    "image": "{wmr_headtrackers}/icons/sample_controller.svg"
+  },
+  "input_source": {
+    "/input/trigger": {
+      "type": "trigger",
+      "value": true,
+      "click": true,
+      "order": 1
+    },
+    "/input/grip": {
+      "type": "grip",
+      "force": true,
+      "value": true,
+      "click": true,
+      "order": 2
+    },
+    "/input/thumbstick": {
+      "type": "joystick",
+      "x": true,
+      "y": true,
+      "click": true,
+      "order": 3
+    },
+    "/input/trackpad": {
+      "type": "trackpad",
+      "x": true,
+      "y": true,
+      "click": true,
+      "touch": true,
+      "order": 4
+    },
+    "/input/system": {
+      "type": "button",
+      "click": true,
+      "order": 5
+    },
+    "/input/a": {
+      "type": "button",
+      "click": true,
+      "order": 6
+    },
+    "/input/b": {
+      "type": "button",
+      "click": true,
+      "order": 7
+    },
+    "/input/skeleton/left": {
+      "type": "skeleton",
+      "skeleton": "/skeleton/hand/left",
+      "side": "left"
+    },
+    "/input/skeleton/right": {
+      "type": "skeleton",
+      "skeleton": "/skeleton/hand/right",
+      "side": "right"
+    },
+    "/pose/raw": {
+      "type": "pose"
+    }
+  },
+  "default_bindings": []
+}
