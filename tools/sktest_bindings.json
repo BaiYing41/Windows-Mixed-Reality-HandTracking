@@ -1,0 +1,25 @@
+{
+  "action_manifest_version": 0,
+  "alias_info": {},
+  "app_key": "sktest",
+  "bindings": {
+    "/actions/sktest": {
+      "skeleton": [
+        {
+          "output": "/actions/sktest/in/skeleton_left",
+          "path": "/user/hand/left/input/skeleton/left"
+        },
+        {
+          "output": "/actions/sktest/in/skeleton_right",
+          "path": "/user/hand/right/input/skeleton/right"
+        }
+      ],
+      "sources": []
+    }
+  },
+  "controller_type": "holographic_controller",
+  "interaction_profiles": [],
+  "localization": {},
+  "options": {},
+  "simulated_actions": []
+}
